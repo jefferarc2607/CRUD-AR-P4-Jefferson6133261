@@ -1,0 +1,46 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+Properties/
+
+# Archivos de usuario y configuración local
+*.user
+*.userprefs
+*.suo
+*.sln.docstates
+
+# Archivos de paquetes NuGet
+packages/
+
+# Archivos compilados / binarios
+*.exe
+*.dll
+*.pdb
+*.cache
+
+# Archivos de recursos compilados
+*.resx
+
+# Archivos de configuración con credenciales (¡importante!)
+# Si tu App.config tiene contraseñas reales, descomenta la línea de abajo
+# App.config
+
+# Archivos temporales y de logs
+*.log
+*.tmp
+*.temp
+
+# Archivos de base de datos locales
+*.mdf
+*.ldf
+
+# Thumbnails de Windows
+Thumbs.db
+ehthumbs.db
+
+# Archivos de Mac
+.DS_Store
+
+# Archivos específicos de tu proyecto que no deben subirse
+ARJeffersonCRUD6133261.slnx
